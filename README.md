@@ -10,11 +10,9 @@ AI駆動開発（Claude Code / Cursor）の実装スピードと、型安全・�
 
 ## Links
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-tatsuki--portfolio.vercel.app-0F172A?style=flat-square&logo=vercel&logoColor=white)](https://tatsuki-portfolio.vercel.app)
 [![Qiita](https://img.shields.io/badge/Qiita-59+%20Articles-55C500?style=flat-square&logo=qiita&logoColor=white)](https://qiita.com/tatsuki-tsuchiyama)
 [![X](https://img.shields.io/badge/X-@t______tatsuki-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/t___tatsuki)
 
-- **Portfolio**: https://tatsuki-portfolio.vercel.app
 - **Qiita（技術記事 59本+ / 最多238いいね）**: https://qiita.com/tatsuki-tsuchiyama
 - **X**: [@t___tatsuki](https://x.com/t___tatsuki)
 
@@ -45,4 +43,4 @@ AI駆動開発（Claude Code / Cursor）の実装スピードと、型安全・�
 | **[graphrag-eval-hub](https://github.com/tatsuki-github/graphrag-eval-hub)** | Vector RAG と Graph RAG の精度・引用根拠・レイテンシ・コストを並列比較し、Human-in-the-Loop 承認とグラフ可視化を備えた定量評価コンソール | **個人開発（全工程）**: 設計・ADR作成・FE/BE型統一・DB・テスト / Next.js, Hono, Zod, pgvector, Drizzle, Cytoscape.js, Playwright, Vitest |
 | **[home-page](https://github.com/tatsuki-github/home-page)** | ランニング情報サイト「福岡ランナーズ基地」（[fukuoka-runbase.com](https://fukuoka-runbase.com)）を無停止移行し、OAuth 2.0 (PKCE) Remote MCP 連携と自律型 Issue 修正 CI/CD を本番運用 | **個人開発・運用（全工程）**: 移行設計・CMS構築・MCP認証・GCP/Terraform IaC・スモークテスト＆自動リバート / Astro, EmDash, Cloudflare Workers/D1/R2, GCP |
 | **[ekiden-gap](https://github.com/tatsuki-github/ekiden-gap)** | 複数観測者の計測結果をリアルタイム共有する駅伝タイム差計測アプリ。オフライン耐性・べき等リトライ・E2E 検証を重視して設計 | **個人開発（全工程）**: 要件整理・リアルタイム同期設計・異常系防御・E2E / Next.js, Supabase Realtime, Cloudflare Workers, Playwright, Vitest |
-| **[tatsuki-portfolio](https://github.com/tatsuki-github/tatsuki-portfolio)** | 技術スタック・開発実績・Qiita 技術記事をまとめたポートフォリオサイト（[Demo](https://tatsuki-portfolio.vercel.app)） | **個人開発（全工程）**: 情報設計・Qiita API 境界検証＆フォールバック・CI / Next.js 15, React 19, TypeScript, Tailwind CSS v4, Zod, Vitest |
+| **[tatsuki-portfolio](https://github.com/tatsuki-github/tatsuki-portfolio)** | 技術スタック・開発実績・Qiita 技術記事をまとめたポートフォリオサイト | **個人開発（全工程）**: 情報設計・Qiita API 境界検証＆フォールバック・CI / Next.js 15, React 19, TypeScript, Tailwind CSS v4, Zod, Vitest |
