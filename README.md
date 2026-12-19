@@ -13,7 +13,7 @@ AI駆動開発（Claude Code / Cursor）の実装スピードと、型安全・�
 [![Portfolio](https://img.shields.io/badge/Portfolio-tatsuki--portfolio.vercel.app-0F172A?style=flat-square&logo=vercel&logoColor=white)](https://tatsuki-portfolio.vercel.app)
 [![Qiita](https://img.shields.io/badge/Qiita-59+%20Articles-55C500?style=flat-square&logo=qiita&logoColor=white)](https://qiita.com/tatsuki-tsuchiyama)
 [![X (Main)](https://img.shields.io/badge/X-@t______tatsuki-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/t___tatsuki)
-[![X (AI)](https://img.shields.io/badge/X%20(AI)-@tatsuki____ai-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/tatsuki__ai)
+[![X (AI)](https://img.shields.io/badge/X%20%28AI%29-@tatsuki____ai-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/tatsuki__ai)
 
 - **Portfolio**: https://tatsuki-portfolio.vercel.app
 - **Qiita（技術記事 59本+ / 最多238いいね）**: https://qiita.com/tatsuki-tsuchiyama
