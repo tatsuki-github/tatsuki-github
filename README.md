@@ -28,7 +28,7 @@
 
 | Project | Overview | Tech |
 | :--- | :--- | :--- |
-| **GraphRAG Eval Hub** | GraphRAGパイプラインの品質・精度を定量評価する検証基盤 | Python / LLM Eval / GraphRAG |
+| **[福岡ランナーズ基地](https://fukuoka-runbase.com)** | ランニング情報サイトの本番運用（無停止移行・Remote MCP連携・自律型Issue修正CI/CD） / [repo](https://github.com/tatsuki-github/home-page) | Astro / EmDash / Cloudflare Workers / GCP |
 | **Running & Athletics MCP** | Garmin Connectや陸上競技リザルトをAIから活用するカスタムMCPサーバー群 | TypeScript / Python / MCP |
 | **地域陸上競技協会サイト刷新** | 地域の競技運営・情報発信を省力化するためのWebサイト移行・運用 | EmDash / Cloudflare Workers |
 
